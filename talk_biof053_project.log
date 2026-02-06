@@ -1,0 +1,392 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  5 FEB 2026 14:34
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**talk_biof053_project.tex
+(./talk_biof053_project.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/slides.cls
+Document Class: slides 2022/05/18 v2.4b Standard LaTeX document class
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/slides.def
+File: slides.def 2022/05/18 v2.4b SLiTeX definitions
+ hacks, slides,
+\c@page=\count196
+
+picture, mods,
+\@smashboxa=\box52
+\@smashboxb=\box53
+\@smashboxc=\box54
+ output, init)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/sfonts.def
+File: sfonts.def 2023/12/02 v2.2f Standard LaTeX slide font definitions
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/ot1lcmss.fd
+File: ot1lcmss.fd 2023/12/02 v2.2f Standard LaTeX slide font definitions
+))
+\c@minutes=\count197
+\c@seconds=\count198
+\c@mv@invisible=\count199
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> OT1/lcmss/m/n on input line 360.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `normal'
+(Font)                  OML/cmm/m/it --> OML/lcmm/m/it on input line 363.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
+(Font)                  OMS/cmsy/m/n --> OMS/lcmsy/m/n on input line 365.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/cmex/m/n --> OMX/lcmex/m/n on input line 367.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `invisible'
+(Font)                  OT1/cmr/m/n --> OT1/lcmss/m/In on input line 370.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `invisible'
+(Font)                  OML/cmm/m/it --> OML/lcmm/m/Iit on input line 372.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `invisible'
+(Font)                  OMS/cmsy/m/n --> OMS/lcmsy/m/In on input line 374.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `invisibl
+e'
+(Font)                  OMX/cmex/m/n --> OMX/lcmex/m/In on input line 376.
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count266
+\Gm@cntv=\count267
+\c@Gm@tempcnt=\count268
+\Gm@bindingoffset=\dimen141
+\Gm@wd@mp=\dimen142
+\Gm@odd@mp=\dimen143
+\Gm@even@mp=\dimen144
+\Gm@layoutwidth=\dimen145
+\Gm@layoutheight=\dimen146
+\Gm@layouthoffset=\dimen147
+\Gm@layoutvoffset=\dimen148
+\Gm@dimlist=\toks18
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2024/04/13 v1.2c Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen149
+\Gin@req@width=\dimen150
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/color.sty
+Package: color 2024/06/23 v1.3e Standard LaTeX Color (DPC)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package color Info: Driver file: pdftex.def on input line 149.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/tools/verbatim.sty
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks19
+\verbatim@line=\toks20
+\verbatim@in@stream=\read2
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/nopageno/nopageno.sty
+Package: nopageno 1989/01/01 no page numbers (DPC)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/setspace/setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count269
+\l__pdf_internal_box=\box55
+)
+(./talk_biof053_project.aux)
+\openout1 = `talk_biof053_project.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OT1/lcmss/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: landscape 
+* h-part:(L,W,R)=(5.69046pt, 783.58907pt, 5.69046pt)
+* v-part:(T,H,B)=(5.69046pt, 602.91408pt, 5.69046pt)
+* \paperwidth=794.96999pt
+* \paperheight=614.295pt
+* \textwidth=783.58907pt
+* \textheight=602.91408pt
+* \oddsidemargin=-66.57953pt
+* \evensidemargin=-66.57953pt
+* \topmargin=-66.57953pt
+* \headheight=0.0pt
+* \headsep=0.0pt
+* \topskip=30.0pt
+* \footskip=0.0pt
+* \marginparwidth=58.0312pt
+* \marginparsep=5.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 2.0pt minus 4.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+(/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count270
+\scratchdimen=\dimen151
+\scratchbox=\box56
+\nofMPsegments=\count271
+\nofMParguments=\count272
+\everyMPshowfont=\toks21
+\MPscratchCnt=\count273
+\MPscratchDim=\dimen152
+\MPnumerator=\count274
+\makeMPintoPDFobject=\count275
+\everyMPtoPDFconversion=\toks22
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
+e
+))
+
+[1
+
+{/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
+<figs/dogma.png, id=8, 595.22375pt x 304.13625pt>
+File: figs/dogma.png Graphic file (type png)
+<use figs/dogma.png>
+Package pdftex.def Info: figs/dogma.png  used on input line 43.
+(pdftex.def)             Requested size: 505.89pt x 258.48918pt.
+
+
+[2 <./figs/dogma.png>]
+<figs/16s-5s-trna-allblack.pdf, id=14, 794.97pt x 614.295pt>
+File: figs/16s-5s-trna-allblack.pdf Graphic file (type pdf)
+<use figs/16s-5s-trna-allblack.pdf>
+Package pdftex.def Info: figs/16s-5s-trna-allblack.pdf  used on input line 53.
+(pdftex.def)             Requested size: 758.83499pt x 586.38895pt.
+
+
+[3 <./figs/16s-5s-trna-allblack.pdf>]
+LaTeX Font Info:    Trying to load font information for OML+lcmm on input line 
+68.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/omllcmm.fd
+File: omllcmm.fd 2023/12/02 v2.2f Standard LaTeX slide font definitions
+)
+LaTeX Font Info:    Trying to load font information for OMS+lcmsy on input line
+ 68.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/omslcmsy.fd
+File: omslcmsy.fd 2023/12/02 v2.2f Standard LaTeX slide font definitions
+)
+LaTeX Font Info:    Trying to load font information for OMX+lcmex on input line
+ 68.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/omxlcmex.fd
+File: omxlcmex.fd 2023/12/02 v2.2f Standard LaTeX slide font definitions
+)
+LaTeX Font Info:    External font `cmex10 at17.28pt' loaded for size
+(Font)              <16.59> on input line 68.
+LaTeX Font Info:    External font `cmex10 at17.28pt' loaded for size
+(Font)              <12> on input line 68.
+LaTeX Font Info:    External font `cmex10 at17.28pt' loaded for size
+(Font)              <7> on input line 68.
+
+
+[4]
+<figs/rfam-logo.png, id=49, 321.2pt x 94.3525pt>
+File: figs/rfam-logo.png Graphic file (type png)
+<use figs/rfam-logo.png>
+Package pdftex.def Info: figs/rfam-logo.png  used on input line 135.
+(pdftex.def)             Requested size: 180.67499pt x 53.07457pt.
+
+
+[5 <./figs/rfam-logo.png>]
+LaTeX Font Info:    External font `cmex10 at17.28pt' loaded for size
+(Font)              <19.907> on input line 185.
+LaTeX Font Info:    External font `cmex10 at17.28pt' loaded for size
+(Font)              <13.82> on input line 185.
+
+
+[6]
+
+[7]
+
+[8]
+<figs/bert.png, id=65, 477.58424pt x 246.9225pt>
+File: figs/bert.png Graphic file (type png)
+<use figs/bert.png>
+Package pdftex.def Info: figs/bert.png  used on input line 307.
+(pdftex.def)             Requested size: 650.43pt x 336.29993pt.
+
+
+[9 <./figs/bert.png>]
+File: figs/bert.png Graphic file (type png)
+<use figs/bert.png>
+Package pdftex.def Info: figs/bert.png  used on input line 330.
+(pdftex.def)             Requested size: 505.89pt x 261.56703pt.
+
+
+[10]
+<figs/slide-sentence.png, id=73, 1342.01375pt x 667.49374pt>
+File: figs/slide-sentence.png Graphic file (type png)
+<use figs/slide-sentence.png>
+Package pdftex.def Info: figs/slide-sentence.png  used on input line 352.
+(pdftex.def)             Requested size: 650.43pt x 323.51001pt.
+
+
+[11 <./figs/slide-sentence.png>]
+<figs/slide-keys.png, id=78, 1026.83624pt x 612.2875pt>
+File: figs/slide-keys.png Graphic file (type png)
+<use figs/slide-keys.png>
+Package pdftex.def Info: figs/slide-keys.png  used on input line 374.
+(pdftex.def)             Requested size: 505.89pt x 301.65848pt.
+
+
+[12 <./figs/slide-keys.png>]
+
+[13]
+<figs/orig-tbl.png, id=87, 633.36626pt x 231.86626pt>
+File: figs/orig-tbl.png Graphic file (type png)
+<use figs/orig-tbl.png>
+Package pdftex.def Info: figs/orig-tbl.png  used on input line 483.
+(pdftex.def)             Requested size: 722.7pt x 264.58853pt.
+
+
+[14 <./figs/orig-tbl.png>]
+<figs/orig_chart.png, id=92, 555.0336pt x 391.7034pt>
+File: figs/orig_chart.png Graphic file (type png)
+<use figs/orig_chart.png>
+Package pdftex.def Info: figs/orig_chart.png  used on input line 493.
+(pdftex.def)             Requested size: 722.7pt x 510.0571pt.
+
+
+[15 <./figs/orig_chart.png>]
+<figs/margin1_orig.png, id=97, 699.61375pt x 161.60374pt>
+File: figs/margin1_orig.png Graphic file (type png)
+<use figs/margin1_orig.png>
+Package pdftex.def Info: figs/margin1_orig.png  used on input line 503.
+(pdftex.def)             Requested size: 722.7pt x 166.94688pt.
+
+
+[16 <./figs/margin1_orig.png>]
+<figs/margin2_orig.png, id=102, 998.73125pt x 551.05875pt>
+File: figs/margin2_orig.png Graphic file (type png)
+<use figs/margin2_orig.png>
+Package pdftex.def Info: figs/margin2_orig.png  used on input line 514.
+(pdftex.def)             Requested size: 722.7pt x 398.7716pt.
+
+
+[17 <./figs/margin2_orig.png>]
+<figs/planA-tbl.png, id=107, 629.35126pt x 236.885pt>
+File: figs/planA-tbl.png Graphic file (type png)
+<use figs/planA-tbl.png>
+Package pdftex.def Info: figs/planA-tbl.png  used on input line 525.
+(pdftex.def)             Requested size: 722.7pt x 272.03609pt.
+
+
+[18 <./figs/planA-tbl.png>]
+<figs/planA_chart.png, id=112, 555.0336pt x 391.7034pt>
+File: figs/planA_chart.png Graphic file (type png)
+<use figs/planA_chart.png>
+Package pdftex.def Info: figs/planA_chart.png  used on input line 535.
+(pdftex.def)             Requested size: 578.15999pt x 408.04329pt.
+
+
+[19 <./figs/planA_chart.png>]
+<figs/planB-tbl.png, id=118, 641.39626pt x 244.915pt>
+File: figs/planB-tbl.png Graphic file (type png)
+<use figs/planB-tbl.png>
+Package pdftex.def Info: figs/planB-tbl.png  used on input line 565.
+(pdftex.def)             Requested size: 722.7pt x 275.96591pt.
+
+
+[20 <./figs/planB-tbl.png>]
+<figs/planB_chart.png, id=123, 630.1944pt x 410.4936pt>
+File: figs/planB_chart.png Graphic file (type png)
+<use figs/planB_chart.png>
+Package pdftex.def Info: figs/planB_chart.png  used on input line 575.
+(pdftex.def)             Requested size: 722.7pt x 470.74861pt.
+
+
+[21 <./figs/planB_chart.png>]
+<figs/summary.png, id=128, 642.4803pt x 353.4003pt>
+File: figs/summary.png Graphic file (type png)
+<use figs/summary.png>
+Package pdftex.def Info: figs/summary.png  used on input line 582.
+(pdftex.def)             Requested size: 722.7pt x 397.54738pt.
+
+
+[22 <./figs/summary.png>]
+
+[23]
+
+[24] (./talk_biof053_project.aux)
+ ***********
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 2284 strings out of 473190
+ 40228 string characters out of 5715801
+ 439450 words of memory out of 5000000
+ 25538 multiletter control sequences out of 15000+600000
+ 564548 words of font info for 55 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 57i,6n,65p,242b,258s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/latxfont/lcmss8
+.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/latxfont/l
+cmssb8.pfb>
+Output written on talk_biof053_project.pdf (24 pages, 1470473 bytes).
+PDF statistics:
+ 154 PDF objects out of 1000 (max. 8388607)
+ 81 compressed objects within 1 object stream
+ 0 named destinations out of 1000 (max. 500000)
+ 76 words of extra memory for PDF output out of 10000 (max. 10000000)
+
